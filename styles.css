@@ -1,0 +1,39 @@
+h1 {
+    font-weight: normal;
+    border-bottom: 1px solid #000;
+    font-family: Times;
+}
+
+h2 {
+    font-weight: normal;
+    border-bottom: 1px solid #000;
+    font-family: Times;
+}
+
+.other_lang_h {
+    font-weight: normal;
+    border-bottom: 1px solid #000;
+    font-family: Times;
+    font-style: italic;
+}
+
+p {
+    font-family: sans-serif
+}
+
+ul {
+    font-family: sans-serif
+}
+
+ol {
+    font-family: sans-serif
+}
+
+a {
+    text-decoration: none;
+    color: #336acf;
+}
+
+a:hover {
+    text-decoration: underline;
+}
